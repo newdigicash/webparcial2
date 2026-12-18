@@ -199,3 +199,111 @@ button[type="submit"]:hover {
 .btn-delete:hover {
     background-color: #c0392b;
 }
+
+/* estilo para ventas */
+.form-container .linea-producto {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    background-color: #f3f4f6;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.form-container .linea-producto label {
+    display: inline-block;
+    width: auto;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.form-container .linea-producto select {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+}
+
+.form-container .linea-producto input[type="number"] {
+    width: 75px;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.form-container .btn-eliminar-linea {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    cursor: pointer;
+    font-weight: bold;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-container .btn-eliminar-linea:hover:not(:disabled) {
+    background-color: #dc2626;
+}
+
+.form-container .btn-eliminar-linea:disabled {
+    background-color: #d1d5db;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.productos-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px; 
+    margin-bottom: 10px;
+}
+
+.productos-header label {
+    margin: 0;
+}
+p.mensaje {
+    padding: 0.8em;
+    background-color: #effbf4;
+    border-radius: 8px;
+    color: black;
+}
+p.error{
+    padding: 0.8em;
+    background-color: #ffd6dc;
+    border-radius: 8px;
+    color: black;
+}
+
+.btn-add-producto, .btn-anular, .btn-pagar {
+    background-color: #3acf76;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+    border: none;
+    box-shadow: none;
+    outline: none;
+}
+
+.btn-add-producto:hover {
+    background-color: #30c56b;
+}
+
+.btn-anular {
+    background-color: #ff5c77;
+}
+.btn-pagar {
+    background-color: #3662e3;
+}
+

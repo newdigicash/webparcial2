@@ -28,6 +28,7 @@ if ($error === '' && $errParam === 'no_encontrado') {
     <div class="container">
         <section class="header-section">
             <h1>Listado de Productos</h1>
+            <a href="index.php?modulo=ventas" class="btn-cancelar">Ventas</a>
             <a href="index.php?modulo=productos&accion=crear" class="btn-add">Nuevo Producto</a>
         </section>
 

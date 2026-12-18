@@ -84,7 +84,7 @@ class ClienteController {
         } catch (RuntimeException $e) {
             $this->index('', $e->getMessage());
         } catch (PDOException $e) {
-            $this->index('', 'No se pudo eliminar el cliente por restricciones de integridad en la base de datos.');
+            $this->index('', 'No se pudo eliminar el cliente.');
         }
     }
 }

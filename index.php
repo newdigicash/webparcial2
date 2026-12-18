@@ -2,8 +2,9 @@
 
 require_once __DIR__ . '/controllers/ClienteController.php';
 require_once __DIR__ . '/controllers/ProductoController.php';
+require_once __DIR__ . '/controllers/VentaController.php';
 
-$modulo = $_GET['modulo'] ?? 'clientes';
+$modulo = $_GET['modulo'] ?? 'ventas';
 $accion = $_GET['accion'] ?? 'index';
 $id = isset($_GET['id']) && filter_var($_GET['id'], FILTER_VALIDATE_INT) ? (int) $_GET['id'] : 0;
 
@@ -60,6 +61,42 @@ try {
                         exit;
                     }
                     $controlador->eliminar($id);
+                    break;
+                default:
+                    $controlador->index();
+                    break;
+            }
+            break;
+
+        case 'ventas':
+            $controlador = new VentaController();
+            switch ($accion) {
+                case 'index':
+                    $controlador->index();
+                    break;
+                case 'crear':
+                    $controlador->crear();
+                    break;
+                case 'ver':
+                    if ($id <= 0) {
+                        header('Location: index.php?modulo=ventas&accion=index&err=no_encontrada');
+                        exit;
+                    }
+                    $controlador->ver($id);
+                    break;
+                case 'pagar':
+                    if ($id <= 0) {
+                        header('Location: index.php?modulo=ventas&accion=index&err=no_encontrada');
+                        exit;
+                    }
+                    $controlador->pagar($id);
+                    break;
+                case 'anular':
+                    if ($id <= 0) {
+                        header('Location: index.php?modulo=ventas&accion=index&err=no_encontrada');
+                        exit;
+                    }
+                    $controlador->anular($id);
                     break;
                 default:
                     $controlador->index();
